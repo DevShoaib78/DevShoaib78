@@ -33,11 +33,11 @@
 <table>
   <tr>
     <td width="70" align="center">
-      <img src="https://avatars.githubusercontent.com/u/316966822?v=4" width="50" alt="Onething Studio">
+      <img src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/the-foundry-byte.png?v=6" width="50" alt="The Foundry Byte">
     </td>
     <td>
-      <b>Onething Studio</b> &nbsp;·&nbsp; Co-Founder &nbsp;·&nbsp; <a href="https://onething.studio">onething.studio</a><br>
-      <sub>Digital product studio. Ideas to shipped MVPs in 1 to 4 weeks.</sub>
+      <b>The Foundry Byte</b> &nbsp;·&nbsp; Founder and CEO &nbsp;·&nbsp; <a href="https://thefoundrybyte.com">thefoundrybyte.com</a><br>
+      <sub>Digital product studio for founders. Websites, apps and MVPs, from idea to launch in 1 to 4 weeks.</sub>
     </td>
   </tr>
   <tr>
@@ -57,8 +57,11 @@
 
 | Project | What it is | Built with | Status |
 |---|---|---|---|
+| **MasterPro Restoration** | Restoration and construction company in Toronto and the GTA, with service pages, projects and quote requests | Next.js · Tailwind · Framer Motion | [Live](https://masterpro.ca) |
+| **Guardian Property Management** | Condominium management firm in Toronto, Durham Region and the GTA, serving owners since 1989 | Next.js · Tailwind · Framer Motion | [Live](https://gpms.ca) |
+| **Saratoga Contractors** | Design-build contractor for custom homes, commercial buildings and data centers | Next.js · Tailwind · Framer Motion | [Live](https://saratogac.com) |
 | **Academic Ally** | Study resource platform for university students, from notes and past papers to exam prep | Flutter · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.academically) |
-| **FIXIT** | Home services platform for Canada. Customer, partner and admin apps in one Flutter monorepo | Flutter · Dart · Riverpod | In development |
+| **FIXIT** | Home services marketplace for Canada and India. Customer, partner and admin apps in one Flutter monorepo | Flutter · Dart · Riverpod | In development |
 | **Eat Good Club** | Health led food brand on a mission to make good food the new normal | Next.js · GSAP · Tailwind | [Live](https://www.eatgoodclub.com) |
 | **Skinature** | Premium natural skincare brand. A motion led storefront sitting on a full Supabase backend | Next.js · Supabase · Framer Motion | [Live](https://www.skinature.org) |
 | **Souq-E-Deccan** | Hyderabad's first online visual booking system for an expo, built out into a multi vendor marketplace with a full backend | Next.js · Supabase | [Live](https://www.souqedeccan.com/) |
@@ -86,7 +89,7 @@
 | **Ambliq Solutions** | AI automation for service businesses | Next.js · GSAP | [Live](https://www.ambliqsolutions.com) |
 | **Clinexa by MakeBit** | AI powered symptom analysis. Agentic, explainable, multilingual | React · Vite · Gemini | [Live](https://clinexa-by-makebit.vercel.app/) |
 | **NexBid** | Construction tender discovery platform | React · Vite · Supabase | [Live](https://nexbid.netlify.app/) |
-| **Chipzenix** | Semiconductor engineering company site | Next.js · GSAP | [Live](https://chipzenix.vercel.app) |
+| **Chipzenix** | Semiconductor engineering company site | Next.js · GSAP | [Live](https://chipzenix.com) |
 | **PetSwipe** | Swipe to match pet adoption app | React · Vite · Supabase | [Live](https://petswipe-petmatch.netlify.app) |
 
 </div>
@@ -124,7 +127,7 @@
 | **Shoaib Khan** | Content creator and entrepreneur | Next.js · GSAP | [Live](https://beingashoaib.com) |
 | **Sayeeda Jabri** | Co-founder, Hyderabad Hustlers | React · GSAP · Framer Motion | [Live](https://sayeedajabri.com) |
 | **Umar Shoaib** | A developer | Next.js · Gemini · Firebase | [Live](https://umarportfolio-chi.vercel.app/) |
-| **Onething Studio** | Our Studio. MVPs in 1 to 4 weeks | React · Vite · Framer Motion | [Live](https://onething.studio) |
+| **The Foundry Byte** | My studio. Websites, apps and MVPs in 1 to 4 weeks | Next.js · Tailwind · Motion | [Live](https://thefoundrybyte.com) |
 
 </div>
 </details>
@@ -138,7 +141,12 @@
 <br>
 
 **FIXIT** is three Flutter apps (customer, partner, admin) sharing `fixit_core` and `fixit_ui`
-packages in a single monorepo. Currently in development.
+packages in a single monorepo, for home services in Canada and India. Currently in development.
+
+<br>
+
+**Day Dots** is an Android home screen widget that shows your year one dot at a time: days gone,
+today, and the days still ahead. Built with Flutter and Kotlin.
 
 <br>
 
@@ -153,6 +161,40 @@ learning the framework from November 2023 onward, each committed on the day it w
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/note-light.svg?v=5">
   <img alt="Note: most repositories here are private because they hold client code. The work itself is public, every project above is live and the links go straight to it." src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/note-dark.svg?v=5" width="100%">
 </picture>
+<br>
+
+## 🌍 Open source
+
+<h3>45 pull requests to 21 open source projects. 33 merged so far.</h3>
+
+<div align="center">
+
+| Project | What it is | Merged | Open |
+|---|---|:---:|:---:|
+| [**Microsoft PyRIT**](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3ADevShoaib78) | Microsoft's toolkit for finding risks in generative AI systems | 4 | |
+| [**Ubuntu App Center**](https://github.com/ubuntu/app-center/pulls?q=is%3Apr+author%3ADevShoaib78) | The app store for Ubuntu, built with Flutter | 1 | |
+| [**ClickHouse ClickStack**](https://github.com/ClickHouse/ClickStack/pulls?q=is%3Apr+author%3ADevShoaib78) | Observability for logs, metrics, traces and session replays | 1 | |
+| [**AMD GAIA**](https://github.com/amd/gaia/pulls?q=is%3Apr+author%3ADevShoaib78) | AMD's framework for AI agents that run on your PC | 2 | |
+| [**SchemaStore**](https://github.com/SchemaStore/schemastore/pulls?q=is%3Apr+author%3ADevShoaib78) | The JSON schemas behind autocomplete in most code editors | 2 | |
+| [**PyMC Marketing**](https://github.com/pymc-labs/pymc-marketing/pulls?q=is%3Apr+author%3ADevShoaib78) | Bayesian marketing mix and customer lifetime value models | 1 | |
+| [**Fluent UI for Flutter**](https://github.com/bdlukaa/fluent_ui/pulls?q=is%3Apr+author%3ADevShoaib78) | Microsoft's WinUI design in Flutter | 3 | |
+| [**Spec Kitty**](https://github.com/open-kitty/spec-kitty/pulls?q=is%3Apr+author%3ADevShoaib78) | Spec-driven development for AI coding agents | 6 | |
+| [**Autonomous Vehicle Control Guide**](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pulls?q=is%3Apr+author%3ADevShoaib78) | Python samples of self-driving control algorithms | 4 | |
+| [**Obtainium**](https://github.com/ImranR98/Obtainium/pulls?q=is%3Apr+author%3ADevShoaib78) | Android app updates straight from the source | 1 | 1 |
+| [**Tabularis**](https://github.com/TabularisDB/tabularis/pulls?q=is%3Apr+author%3ADevShoaib78) | Desktop SQL workspace with notebooks | 2 | |
+| [**MiniSearch**](https://github.com/felladrin/MiniSearch/pulls?q=is%3Apr+author%3ADevShoaib78) | Private web search with an AI assistant in the browser | 2 | |
+| [**OpenNutriTracker**](https://github.com/simonoppowa/OpenNutriTracker/pulls?q=is%3Apr+author%3ADevShoaib78) | Private calorie tracker built with Flutter | 1 | |
+| [**Silex**](https://github.com/silexlabs/Silex/pulls?q=is%3Apr+author%3ADevShoaib78) | Visual builder for static websites | 1 | |
+| [**SnapOtter**](https://github.com/snapotter-hq/SnapOtter/pulls?q=is%3Apr+author%3ADevShoaib78) | Self-hosted tool to convert, compress and edit files | 1 | |
+| [**Community Platform**](https://github.com/ONEARMY/community-platform/pulls?q=is%3Apr+author%3ADevShoaib78) | ONEARMY's platform for communities tackling global problems | 1 | |
+| [**Flutter**](https://github.com/flutter/flutter/pulls?q=is%3Apr+author%3ADevShoaib78) | Google's UI toolkit for mobile, web and desktop | | 1 |
+| [**Ionic Capacitor**](https://github.com/ionic-team/capacitor/pulls?q=is%3Apr+author%3ADevShoaib78) | Native runtime for web apps on iOS and Android | | 2 |
+| [**Style Dictionary**](https://github.com/style-dictionary/style-dictionary/pulls?q=is%3Apr+author%3ADevShoaib78) | Design tokens to code for any platform | | 3 |
+
+</div>
+
+<sub>Every pull request, merged, open and closed: [see them all on GitHub](https://github.com/pulls?q=is%3Apr+author%3ADevShoaib78+-user%3ADevShoaib78+-repo%3Amdmohsin7%2Fonething). Counted on 16 December 2026.</sub>
+
 <br>
 
 ## 🛠️ What I build with
