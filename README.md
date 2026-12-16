@@ -36,7 +36,7 @@
       <img src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/the-foundry-byte.png?v=6" width="50" alt="The Foundry Byte">
     </td>
     <td>
-      <b>The Foundry Byte</b> &nbsp;·&nbsp; Founder and CEO &nbsp;·&nbsp; <a href="https://thefoundrybyte.com">thefoundrybyte.com</a><br>
+      <b>The Foundry Byte™</b> &nbsp;·&nbsp; Founder and CEO &nbsp;·&nbsp; <a href="https://thefoundrybyte.com">thefoundrybyte.com</a><br>
       <sub>Digital product studio for founders. Websites, apps and MVPs, right from idea to launch in a few weeks.</sub>
     </td>
   </tr>
