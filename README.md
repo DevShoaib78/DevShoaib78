@@ -37,7 +37,7 @@
     </td>
     <td>
       <b>The Foundry Byte</b> &nbsp;·&nbsp; Founder and CEO &nbsp;·&nbsp; <a href="https://thefoundrybyte.com">thefoundrybyte.com</a><br>
-      <sub>Digital product studio for founders. Websites, apps and MVPs, from idea to launch in 1 to 4 weeks.</sub>
+      <sub>Digital product studio for founders. Websites, apps and MVPs, right from idea to launch in a few weeks.</sub>
     </td>
   </tr>
   <tr>
@@ -127,7 +127,7 @@
 | **Shoaib Khan** | Content creator and entrepreneur | Next.js · GSAP | [Live](https://beingashoaib.com) |
 | **Sayeeda Jabri** | Co-founder, Hyderabad Hustlers | React · GSAP · Framer Motion | [Live](https://sayeedajabri.com) |
 | **Umar Shoaib** | A developer | Next.js · Gemini · Firebase | [Live](https://umarportfolio-chi.vercel.app/) |
-| **The Foundry Byte** | My studio. Websites, apps and MVPs in 1 to 4 weeks | Next.js · Tailwind · Motion | [Live](https://thefoundrybyte.com) |
+| **The Foundry Byte** | My studio. Websites, apps and MVPs in a few weeks | Next.js · Tailwind · Motion | [Live](https://thefoundrybyte.com) |
 
 </div>
 </details>
