@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-dark.svg?v=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-light.svg?v=6">
-  <img alt="Hola, I am Mohammed Shoaib Choudry" src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-dark.svg?v=6" width="100%">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-dark.svg?v=7">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-light.svg?v=7">
+  <img alt="Hola, I am Mohammed Shoaib Choudry" src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/header-dark.svg?v=7" width="100%">
 </picture>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <br>
 
-<h3 align="center">I think like a founder and build like an engineer:<br>spotting the problem, shipping the product, and growing the business around it.</h3>
+<h3 align="center">I try to think like a founder and build MVPs from day one,<br>taking an idea from the first sketch to a product people actually use.</h3>
 
 <br>
 
@@ -59,14 +59,14 @@
 |---|---|---|---|
 | **MasterPro Restoration** | Restoration and construction company in Toronto and the GTA, with service pages, projects and quote requests | Next.js · Tailwind · Framer Motion | [Live](https://masterpro.ca) |
 | **Guardian Property Management** | Condominium management firm in Toronto, Durham Region and the GTA, serving owners since 1989 | Next.js · Tailwind · Framer Motion | [Live](https://gpms.ca) |
-| **ScrapKart** | India's industrial scrap marketplace, with verified buyers, open bids and confirmed pickups | Next.js · TypeScript | [Live](https://scrapkart.app) |
-| **Hyderabad Hustlers** | Website for a Hyderabad media and podcast platform, covering podcasts, reels, events and a guest directory with profile pages opened from QR codes on Hustler Cards | Next.js · Tailwind | [Live](https://www.hyderabadhustlers.com) |
+| **Souq-E-Deccan** | Hyderabad's first online visual booking system for an expo, built out into a multi vendor marketplace with a full backend | Next.js · Supabase | [Live](https://www.souqedeccan.com/) |
 | **Skinature** | Premium natural skincare brand. A motion led storefront sitting on a full Supabase backend | Next.js · Supabase · Framer Motion | [Live](https://www.skinature.org) |
+| **Hyderabad Hustlers** | Website for a Hyderabad media and podcast platform, covering podcasts, reels, events and a guest directory with profile pages opened from QR codes on Hustler Cards | Next.js · Tailwind | [Live](https://www.hyderabadhustlers.com) |
 | **Saratoga Contractors** | Design-build contractor for custom homes, commercial buildings and data centers | Next.js · Tailwind · Framer Motion | [Live](https://saratogac.com) |
+| **ScrapKart** | India's industrial scrap marketplace, with verified buyers, open bids and confirmed pickups | Next.js · TypeScript | [Live](https://scrapkart.app) |
 | **Academic Ally** | Study resource platform for university students, from notes and past papers to exam prep | Flutter · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.academically) |
 | **FIXIT** | Home services marketplace for Canada and India. Customer, partner and admin apps in one Flutter monorepo | Flutter · Dart · Riverpod | In development |
 | **Eat Good Club** | Health led food brand on a mission to make good food the new normal | Next.js · GSAP · Tailwind | [Live](https://www.eatgoodclub.com) |
-| **Souq-E-Deccan** | Hyderabad's first online visual booking system for an expo, built out into a multi vendor marketplace with a full backend | Next.js · Supabase | [Live](https://www.souqedeccan.com/) |
 | **Brandqraft** | Branding and digital marketing studio | Next.js · Framer Motion | [Live](https://brandqraft.co) |
 | **CyFi** | Bilingual (EN/AR) product site for a cybersecurity firm based in Saudi Arabia | React · Vite · i18next | [Live](https://cyfi.sa) |
 | **HASCO** | Bilingual (EN/AR) portal for a Saudi marine, logistics and facility management group | Next.js · next-intl · Supabase | [Live](https://hasco.com.sa) |
