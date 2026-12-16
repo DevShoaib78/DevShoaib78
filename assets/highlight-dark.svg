@@ -3,9 +3,9 @@
     .up { opacity:0; transform:translateY(10px); animation:up .7s cubic-bezier(.2,.7,.3,1) forwards; }
     @keyframes up { to { opacity:1; transform:translateY(0);} }
     .u2 { animation-delay:.16s }
-    .ring { stroke-dasharray:2000; stroke-dashoffset:2000;
+    .ring { stroke-dasharray:1; stroke-dashoffset:1;
             animation:draw 2.1s cubic-bezier(.35,.75,.4,1) .5s forwards; }
-    .tail { stroke-dasharray:150; stroke-dashoffset:150;
+    .tail { stroke-dasharray:1; stroke-dashoffset:1;
             animation:draw .5s ease-out 2.4s forwards; }
     @keyframes draw { to { stroke-dashoffset:0; } }
     .big  { font:700 31px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;
@@ -18,7 +18,7 @@
 
   <!-- circled by hand, with room to breathe -->
   <g fill="none" stroke="#f97316" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ring"
+    <path class="ring" pathLength="1"
           d="M238 42
              C348 25 512 19 638 32
              C742 43 830 68 848 102
@@ -26,7 +26,7 @@
              C540 191 320 190 196 171
              C88 155 50 114 84 86
              C114 61 184 49 246 45"/>
-    <path class="tail"
+    <path class="tail" pathLength="1"
           d="M246 45 C316 41 392 41 452 47"/>
   </g>
 </svg>
