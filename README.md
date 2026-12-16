@@ -16,7 +16,7 @@
 
 <br>
 
-<h3 align="center">Founder of The Foundry Byte and co-founder of Academic Ally.<br>I spot the problem, build the product, and grow the business around it.</h3>
+<h3 align="center">I think like a founder and build like an engineer:<br>spotting the problem, shipping the product, and growing the business around it.</h3>
 
 <br>
 
