@@ -16,14 +16,14 @@
 
 <br>
 
-<h3 align="center">I try to think like a founder and build MVPs from day one,<br>taking an idea from the first sketch to a product people actually use.</h3>
+<h3 align="center">Building products with a founder's mindset,<br>from the first sketch to something people actually use.</h3>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-dark.svg?v=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-light.svg?v=6">
-  <img alt="Over twenty are live right now, across marketplaces, cybersecurity, logistics, AI and community platforms" src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-dark.svg?v=6" width="100%">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-dark.svg?v=7">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-light.svg?v=7">
+  <img alt="Over twenty are live right now, across marketplaces, cybersecurity, logistics, AI and community platforms" src="https://raw.githubusercontent.com/DevShoaib78/DevShoaib78/main/assets/highlight-dark.svg?v=7" width="100%">
 </picture>
 
 <br>

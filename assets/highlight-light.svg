@@ -3,30 +3,42 @@
     .up { opacity:0; transform:translateY(10px); animation:up .7s cubic-bezier(.2,.7,.3,1) forwards; }
     @keyframes up { to { opacity:1; transform:translateY(0);} }
     .u2 { animation-delay:.16s }
-    .ring { stroke-dasharray:2000; stroke-dashoffset:2000;
-            animation:draw 2.1s cubic-bezier(.35,.75,.4,1) .5s forwards; }
-    .tail { stroke-dasharray:150; stroke-dashoffset:150;
-            animation:draw .5s ease-out 2.4s forwards; }
+    .pen  { stroke-dasharray:1; stroke-dashoffset:1; }
+    .lap1 { animation:draw 1.9s cubic-bezier(.45,.1,.35,1) .45s forwards; }
+    .lap2 { animation:draw .75s cubic-bezier(.3,.6,.4,1) 2.25s forwards; }
+    .tick { animation:draw .3s ease-out 2.95s forwards; }
     @keyframes draw { to { stroke-dashoffset:0; } }
     .big  { font:700 31px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;
             fill:#0a0a0a; letter-spacing:-.4px; }
     .small{ font:600 16px 'Segoe UI',Helvetica,Arial,sans-serif; fill:#52525b; }
   </style>
+  <defs>
+    <!-- a little wobble, so the loop reads as a marker on paper rather than a vector ellipse -->
+    <filter id="ink" x="-5%" y="-20%" width="110%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="1" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
   <text class="big up"      x="450" y="92"  text-anchor="middle">Over twenty are live right now!</text>
   <text class="small up u2" x="450" y="120" text-anchor="middle">Across Marketplaces, Cybersecurity, Logistics, AI and Community platforms</text>
 
-  <!-- circled by hand, with room to breathe -->
-  <g fill="none" stroke="#ea580c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ring"
-          d="M238 42
-             C348 25 512 19 638 32
-             C742 43 830 68 848 102
-             C864 133 800 164 686 176
-             C540 191 320 190 196 171
-             C88 155 50 114 84 86
-             C114 61 184 49 246 45"/>
-    <path class="tail"
-          d="M246 45 C316 41 392 41 452 47"/>
+  <!-- one loop, tilted a touch, that overshoots its own start; a lighter second lap on the right; a flick at the end -->
+  <g fill="none" stroke="#FF6720" stroke-linecap="round" stroke-linejoin="round" filter="url(#ink)" transform="rotate(-1.6 450 98)">
+    <path class="pen lap1" pathLength="1" stroke-width="3.6"
+          d="M300 40
+             C420 22 590 20 700 33
+             C795 44 852 68 856 99
+             C860 131 796 157 676 170
+             C530 185 330 184 206 167
+             C104 153 54 121 72 90
+             C90 60 176 42 262 37
+             C352 32 446 31 520 37"/>
+    <path class="pen lap2" pathLength="1" stroke-width="2.2" opacity=".75"
+          d="M640 26
+             C760 32 846 58 866 95
+             C882 128 826 160 712 176"/>
+    <path class="pen tick" pathLength="1" stroke-width="3"
+          d="M520 37 C548 39 566 33 578 26"/>
   </g>
 </svg>
